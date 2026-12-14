@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796019918,
-        "narHash": "sha256-1JC2iZZSZyvbRqyumLPZOwWtEm4BvmfcP/sVc3C99zs=",
+        "lastModified": 1796624688,
+        "narHash": "sha256-YC7BJASWVA3cfObJQcnak3+U38Vap+6/tVtS9zWu7rQ=",
         "owner": "ryebreadgit",
         "repo": "nixos-flake-core",
-        "rev": "a7ffd1ca86d72fc645ebb4f125e572423ddc572b",
+        "rev": "d9b0cf0c68b867cb921d5e680c7b4e9af1f240b9",
         "type": "github"
       },
       "original": {
@@ -22,11 +22,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       },
       "original": {
